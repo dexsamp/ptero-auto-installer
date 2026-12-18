@@ -4,7 +4,7 @@ Menu interaktif berbasis terminal untuk menginstall **Pterodactyl Panel + Wings*
 
 Script ini adalah port Python dari installer otomatis Pterodactyl: satu file `ptero.py`, dijalankan sebagai root, lalu tinggal pilih menu.
 
-> Dibuat untuk **Supriadin Putra (Dex)** · by **Zyrosh AI**
+> by **Zyrosh AI**
 
 ---
 
@@ -108,6 +108,7 @@ Bagian di dalam `ptero.py`:
 
 ---
 
-## 📄 Lisensi
+## 📄 Lisensi & Larangan
 
-Bebas dipakai dan dimodifikasi untuk kebutuhan sendiri.
+- Bebas dipakai dan dimodifikasi untuk kebutuhan sendiri.
+- **DILARANG KERAS UNTUK DIJUAL** — baik versi asli maupun hasil modifikasi.
