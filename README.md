@@ -111,24 +111,3 @@ Bagian di dalam `ptero.py`:
 ## 📄 Lisensi
 
 Bebas dipakai dan dimodifikasi untuk kebutuhan sendiri.
-
----
-
-## 📣 Share
-
-```
-SHARE: PTERO AUTO INSTALLER
-Script Python interaktif untuk install Pterodactyl Panel + Wings di Ubuntu 22.04 / 24.04.
-
-Fitur:
-- Install Panel full (PHP 8.3, MariaDB, Nginx, Redis)
-- Auto Node + Wings (Docker & systemd)
-- phpMyAdmin, tema panel, import egg JSON
-- Buat user admin, subdomain + SSL Let's Encrypt
-- Swap & benchmark VPS
-
-Menu 0–12, tinggal pilih — cocok untuk yang malas setup manual.
-
-Repo: https://github.com/dexsamp/ptero-auto-installer
-By Dex
-```
